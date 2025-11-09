@@ -1,0 +1,6 @@
+yandex-browser
+yandex-browser-beta
+yandex-disk
+yandex-music
+yandex-launcher
+yandex-search
